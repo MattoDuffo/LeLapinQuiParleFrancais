@@ -5,9 +5,9 @@ import { addNewCards, dueItems, newCardsAvailable, Session, sheetCounts, shuffle
 const now = new Date('2026-11-17T12:00:00Z');
 
 describe('cards', () => {
-  it('has 226 cards with 442 review directions', () => {
-    expect(cards).toHaveLength(226);
-    expect(cards.reduce((n, c) => n + c.directions.length, 0)).toBe(442);
+  it('has 236 cards with 462 review directions', () => {
+    expect(cards).toHaveLength(236);
+    expect(cards.reduce((n, c) => n + c.directions.length, 0)).toBe(462);
     expect(cards.filter((c) => c.type === 'pronunciation')).toHaveLength(10);
   });
 });
@@ -29,7 +29,7 @@ describe('adding and reviewing cards', () => {
     const categories = new Set<string>();
     for (let run = 0; run < 200; run++) {
       const p: Progress = {};
-      const added = addNewCards(p, ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N'], 10, now);
+      const added = addNewCards(p, ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O'], 10, now);
       firstPicks.add(added[0].id);
       added.forEach((c) => categories.add(c.category));
     }
@@ -109,7 +109,7 @@ describe('shuffleItems', () => {
 
   it('mixes cards within and across categories', () => {
     const p: Progress = {};
-    const all = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N'];
+    const all = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O'];
     addNewCards(p, all, 1000, now);
     const items = dueItems(p, all, 'fr-en', now);
     const firstCategories = new Set<string>();
@@ -184,14 +184,18 @@ describe('calendar cards', () => {
 });
 
 describe('useful phrases', () => {
-  it('has the phrases on one Phrases sheet, both directions, with the café back', () => {
+  it('has the phrases on two Phrases sheets, both directions, with the café back', () => {
     const phrases = cards.filter((c) => c.category === 'Phrases');
     expect(phrases.map((c) => c.french)).toEqual([
       'Je lui ai dit que...', "J'ai faim!", 'Nous allons en vacances', 'As-tu mon passeport?',
       "Pouvez-vous m'aider?", "Comment tu t'appelles?", 'Où est mon vin?',
       "Qu'est-ce que c'est?", 'Comment vas-tu?', 'Je pense que...',
+      "J'ai TRÈS faim!", 'Bonne nuit!', "J'ai soif!", 'Je veux aller dormir.',
+      'Je suis en tabarnac!', 'Je suis en crisse!', 'On fait un 5 à 7?',
+      'Je vais prendre un café', 'Vous avez du café au lait?', 'Vous faites des cafés lattés?',
     ]);
-    expect(phrases.every((c) => c.sheet === 'N')).toBe(true);
+    expect(phrases.filter((c) => c.sheet === 'N')).toHaveLength(18);
+    expect(phrases.filter((c) => c.sheet === 'O')).toHaveLength(2);
     expect(cardById.get('N-r2c1')?.english).toBe('Where is my wine?');
     expect(phrases.every((c) => c.directions.length === 2)).toBe(true);
     expect(phrases.every((c) => c.backImage === 'assets/backs/Phrases.webp')).toBe(true);
