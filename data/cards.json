@@ -130,6 +130,15 @@
       "back": "source-sheets/Back_PHRASES.png",
       "backImage": "assets/backs/Phrases.webp",
       "description": "Phrases utiles, page 1"
+    },
+    {
+      "sheet": "O",
+      "category": "Phrases",
+      "page": 2,
+      "front": "source-sheets/Front_Phrases2.png",
+      "back": "source-sheets/Back_PHRASES.png",
+      "backImage": "assets/backs/Phrases.webp",
+      "description": "Phrases utiles, page 2"
     }
   ],
   "cards": [
@@ -3968,6 +3977,176 @@
       ],
       "frontImage": "assets/cards/N-r2c4.webp",
       "backImage": "assets/backs/Phrases.webp"
+    },
+    {
+      "id": "N-r2c5",
+      "sheet": "N",
+      "category": "Phrases",
+      "page": 1,
+      "row": 2,
+      "col": 5,
+      "french": "J'ai TRÈS faim!",
+      "english": "I'm VERY hungry!",
+      "type": "vocab",
+      "directions": [
+        "fr-en",
+        "en-fr"
+      ],
+      "frontImage": "assets/cards/N-r2c5.webp",
+      "backImage": "assets/backs/Phrases.webp"
+    },
+    {
+      "id": "N-r2c6",
+      "sheet": "N",
+      "category": "Phrases",
+      "page": 1,
+      "row": 2,
+      "col": 6,
+      "french": "Bonne nuit!",
+      "english": "Good night!",
+      "type": "vocab",
+      "directions": [
+        "fr-en",
+        "en-fr"
+      ],
+      "frontImage": "assets/cards/N-r2c6.webp",
+      "backImage": "assets/backs/Phrases.webp"
+    },
+    {
+      "id": "N-r3c1",
+      "sheet": "N",
+      "category": "Phrases",
+      "page": 1,
+      "row": 3,
+      "col": 1,
+      "french": "J'ai soif!",
+      "english": "I'm thirsty!",
+      "type": "vocab",
+      "directions": [
+        "fr-en",
+        "en-fr"
+      ],
+      "frontImage": "assets/cards/N-r3c1.webp",
+      "backImage": "assets/backs/Phrases.webp"
+    },
+    {
+      "id": "N-r3c2",
+      "sheet": "N",
+      "category": "Phrases",
+      "page": 1,
+      "row": 3,
+      "col": 2,
+      "french": "Je veux aller dormir.",
+      "english": "I want to go to sleep.",
+      "type": "vocab",
+      "directions": [
+        "fr-en",
+        "en-fr"
+      ],
+      "frontImage": "assets/cards/N-r3c2.webp",
+      "backImage": "assets/backs/Phrases.webp"
+    },
+    {
+      "id": "N-r3c3",
+      "sheet": "N",
+      "category": "Phrases",
+      "page": 1,
+      "row": 3,
+      "col": 3,
+      "french": "Je suis en tabarnac!",
+      "english": "I'm furious!",
+      "type": "vocab",
+      "directions": [
+        "fr-en",
+        "en-fr"
+      ],
+      "frontImage": "assets/cards/N-r3c3.webp",
+      "backImage": "assets/backs/Phrases.webp"
+    },
+    {
+      "id": "N-r3c4",
+      "sheet": "N",
+      "category": "Phrases",
+      "page": 1,
+      "row": 3,
+      "col": 4,
+      "french": "Je suis en crisse!",
+      "english": "I'm so mad!",
+      "type": "vocab",
+      "directions": [
+        "fr-en",
+        "en-fr"
+      ],
+      "frontImage": "assets/cards/N-r3c4.webp",
+      "backImage": "assets/backs/Phrases.webp"
+    },
+    {
+      "id": "N-r3c5",
+      "sheet": "N",
+      "category": "Phrases",
+      "page": 1,
+      "row": 3,
+      "col": 5,
+      "french": "On fait un 5 à 7?",
+      "english": "Want to go for happy hour?",
+      "type": "vocab",
+      "directions": [
+        "fr-en",
+        "en-fr"
+      ],
+      "frontImage": "assets/cards/N-r3c5.webp",
+      "backImage": "assets/backs/Phrases.webp"
+    },
+    {
+      "id": "N-r3c6",
+      "sheet": "N",
+      "category": "Phrases",
+      "page": 1,
+      "row": 3,
+      "col": 6,
+      "french": "Je vais prendre un café",
+      "english": "I'll have a coffee",
+      "type": "vocab",
+      "directions": [
+        "fr-en",
+        "en-fr"
+      ],
+      "frontImage": "assets/cards/N-r3c6.webp",
+      "backImage": "assets/backs/Phrases.webp"
+    },
+    {
+      "id": "O-r1c1",
+      "sheet": "O",
+      "category": "Phrases",
+      "page": 2,
+      "row": 1,
+      "col": 1,
+      "french": "Vous avez du café au lait?",
+      "english": "Do you have café au lait?",
+      "type": "vocab",
+      "directions": [
+        "fr-en",
+        "en-fr"
+      ],
+      "frontImage": "assets/cards/O-r1c1.webp",
+      "backImage": "assets/backs/Phrases.webp"
+    },
+    {
+      "id": "O-r1c2",
+      "sheet": "O",
+      "category": "Phrases",
+      "page": 2,
+      "row": 1,
+      "col": 2,
+      "french": "Vous faites des cafés lattés?",
+      "english": "Do you make lattes?",
+      "type": "vocab",
+      "directions": [
+        "fr-en",
+        "en-fr"
+      ],
+      "frontImage": "assets/cards/O-r1c2.webp",
+      "backImage": "assets/backs/Phrases.webp"
     }
   ],
   "categories": [
@@ -4001,7 +4180,7 @@
     },
     {
       "id": "Phrases",
-      "pages": 1
+      "pages": 2
     }
   ]
 }

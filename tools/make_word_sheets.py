@@ -75,13 +75,20 @@ PHRASES = [
     ("Pouvez-vous m'aider?", "Can you help me?"),
     ("Comment tu t'appelles?", "What's your name?"), ("Où est mon vin?", "Where is my wine?"),
     ("Qu'est-ce que c'est?", "What is it?"), ("Comment vas-tu?", "How are you?"),
-    ("Je pense que...", "I think that..."),
+    ("Je pense que...", "I think that..."), ("J'ai TRÈS faim!", "I'm VERY hungry!"),
+    ("Bonne nuit!", "Good night!"), ("J'ai soif!", "I'm thirsty!"),
+    ("Je veux aller dormir.", "I want to go to sleep."),
+    ("Je suis en tabarnac!", "I'm furious!"), ("Je suis en crisse!", "I'm so mad!"),
+    ("On fait un 5 à 7?", "Want to go for happy hour?"),
+    ("Je vais prendre un café", "I'll have a coffee"),
+    ("Vous avez du café au lait?", "Do you have café au lait?"),
+    ("Vous faites des cafés lattés?", "Do you make lattes?"),
 ]
 # id, first sheet letter (sheets A-H are the original printed sets), words, French title
 CATEGORIES = [
     {"id": "Numbers", "first": "I", "words": NUMBERS, "title": "Les nombres"},   # I-K
     {"id": "Calendar", "first": "L", "words": CALENDAR, "title": "Le calendrier"},  # L-M
-    {"id": "Phrases", "first": "N", "words": PHRASES, "title": "Phrases utiles"},  # N-
+    {"id": "Phrases", "first": "N", "words": PHRASES, "title": "Phrases utiles"},  # N-O
 ]
 FRENCH_Y, ENGLISH_Y = 0.335, 0.745  # text centres as a fraction of card height
 FONT_SIZE, MAX_WIDTH = 92, 0.86
